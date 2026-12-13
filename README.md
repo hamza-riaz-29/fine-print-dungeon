@@ -1,5 +1,5 @@
-# Github Repo link : ""
-# Vercel link : ""
+# Github Repo link : "https://github.com/hamza-riaz-29/fine-print-dungeon"
+# Vercel link : "fine-print-dungeon.vercel.app"
 
 # Fine Print Dungeon
 
